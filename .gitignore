@@ -1,0 +1,109 @@
+# ========================================
+# BACKEND (Python/Flask) IGNORES
+# ========================================
+
+# Backend logs and data
+backend/logs/
+backend/ais_data/
+
+# Python Virtual Environment
+backend/venv/
+backend/env/
+backend/ENV/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Python environment variables
+backend/.env
+backend/.env.local
+.env
+.env.local
+
+# ========================================
+# FRONTEND (React/Node.js) IGNORES
+# ========================================
+
+# Node.js dependencies
+frontend/node_modules/
+node_modules/
+/.pnp
+.pnp.js
+
+# Frontend testing
+frontend/coverage/
+/coverage
+
+# Frontend production build
+frontend/build/
+/build
+
+# Frontend environment files
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Node.js logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================================
+# GENERAL IGNORES
+# ========================================
+
+# IDE and Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Backup files
+*.bak
+*.backup
+*~ 

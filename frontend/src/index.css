@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Leaflet map container styles */
+.leaflet-container {
+  width: 100% !important;
+  height: 100% !important;
+  min-height: 600px;
+  z-index: 1;
+  background: #f0f0f0;
+}
+
+/* Fix for Leaflet controls */
+.leaflet-control {
+  z-index: 2;
+}
+
+/* Ensure map tiles are visible */
+.leaflet-tile {
+  filter: none !important;
+  -webkit-filter: none !important;
+}
+
+/* Custom vessel icon styles */
+.custom-vessel-icon {
+  background: none;
+  border: none;
+}
+
+/* Vessel popup styles */
+.vessel-popup {
+  min-width: 200px;
+}
+
+/* Table styles */
+.vessel-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.vessel-table th {
+  position: sticky;
+  top: 0;
+  background-color: #f9fafb;
+  z-index: 10;
+}
+
+/* Split view container styles */
+.split-view-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  height: calc(100vh - 200px);
+  min-height: 600px;
+}
+
+.map-container {
+  position: relative;
+  width: 100%;
+  height: 100vh; /* Full viewport height */
+  min-height: 600px;
+  background-color: #f3f4f6;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.table-container {
+  height: 100%;
+  overflow: auto;
+  background-color: white;
+  border-radius: 0.5rem;
+  padding: 1rem;
+} 
